@@ -1,0 +1,26 @@
+If you're having trouble connecting to a friend in Metastream, it's important to know which method you're using to connect. There are two possible methods: Friend Codes and Direct IP.
+
+## Friend Codes
+
+A friend code is a 64-character code which looks something like this:
+`e1072248e229339983a94684ea6de39336862f276266ccd91368655a77a7c211`
+
+By sharing this with a friend, you're connected to them using Peer-to-Peer (P2P) networking. This relies on a few different services to coordinate sending information between you and the friend you're trying to connect to.
+
+Unfortunately, this can fail for various reasons such as network firewalls or [NAT](https://en.wikipedia.org/wiki/Network_address_translation) configured in your router. If you're on a corporate network, or possibly another network you don't own yourself, it might be using an incompatible type of NAT.
+
+It may be best to try the connecting using a Direct IP if you're experiencing these problems.
+
+## Direct IP
+
+Using your public IP address, a friend can connect directly to your Metastream session. To get your IP address, you can [search on Google for "my ip"](https://www.google.com/search?q=my+ip).
+
+This is generally the most reliable method of connecting to a friend, but it does require forwarding ports.
+
+### Port forwarding
+
+To allow friends to connect to your session, you will need to configure your router to forward port TCP 27064. A guide for this can be found at [portforward.com](https://portforward.com/router.htm).
+
+## More help
+
+If none of the above works for you, we might also be able to help out in the #support channel of the [Metastream Discord community](https://discord.gg/nfwPRb9).
