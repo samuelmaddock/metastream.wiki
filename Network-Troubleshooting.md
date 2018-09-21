@@ -7,7 +7,7 @@ A friend code is a 64-character code which looks something like this:
 
 By sharing this with a friend, you're connected to them using Peer-to-Peer (P2P) networking. This relies on a few different services to coordinate sending information between you and the friend you're trying to connect to.
 
-Unfortunately, this can fail for various reasons such as network firewalls or [NAT](https://en.wikipedia.org/wiki/Network_address_translation) configured in your router. If you're on a corporate network, or possibly another network you don't own yourself, it might be using an incompatible type of NAT.
+Unfortunately, this can fail for various reasons such as network firewalls or [NAT](https://en.wikipedia.org/wiki/Network_address_translation) configured in your router. If you're on a corporate network, or possibly another network you don't own yourself, it might be using an incompatible type of NAT (e.g. symmetric NAT).
 
 It may be best to try the connecting using a Direct IP if you're experiencing these problems.
 
