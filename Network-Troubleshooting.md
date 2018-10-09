@@ -19,7 +19,7 @@ This is generally the most reliable method of connecting to a friend, but it doe
 
 ### Port forwarding
 
-The required port to forward is TCP 27064. This should be the destination port if your router specifies. Here's a guide for [how to set up port forwarding on a router](https://www.wikihow.com/Set-Up-Port-Forwarding-on-a-Router).
+Here's a guide for [how to set up port forwarding on a router](https://www.wikihow.com/Set-Up-Port-Forwarding-on-a-Router). The required port to forward is TCP 27064. This should be the destination port if your router specifies.
 
 ### Hamachi
 
