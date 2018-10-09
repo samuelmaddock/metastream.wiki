@@ -13,7 +13,7 @@ You can try configuring your router to use an Open NAT configuration. Otherwise 
 
 ## Direct IP
 
-Using your public IP address, a friend can connect directly to your Metastream session. To get your IP address, you can [search on Google for "my ip"](https://www.google.com/search?q=my+ip).
+Using your public IP address, a friend can connect directly to your Metastream session. To get your public IP address, you can [search on Google for "my ip"](https://www.google.com/search?q=my+ip).
 
 This is generally the most reliable method of connecting to a friend, but it does require forwarding ports.
 
