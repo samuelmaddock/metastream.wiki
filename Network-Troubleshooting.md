@@ -19,7 +19,11 @@ This is generally the most reliable method of connecting to a friend, but it doe
 
 ### Port forwarding
 
-To allow friends to connect to your session, you will need to configure your router to forward port TCP 27064. A guide for this can be found at [portforward.com](https://portforward.com/router.htm).
+The required port to forward is TCP 27064. This should be the destination port if your router specifies. Here's a guide for [how to set up port forwarding on a router](https://www.wikihow.com/Set-Up-Port-Forwarding-on-a-Router).
+
+### Hamachi
+
+[Hamachi](http://www.vpn.net/) is an alternative tool you can use to establish Direct IP connections without forwarding ports.
 
 ## More help
 
