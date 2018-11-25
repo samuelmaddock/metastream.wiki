@@ -2,7 +2,7 @@ If you're having trouble connecting to a friend in Metastream, it's important to
 
 ## [Discord](https://discordapp.com/)
 
-Discord relies on Friend Codes for establishing a connection. See the next section for more info.
+Discord invites for Metastream rely on Friend Codes for establishing a connection. See the next section for more info.
 
 If you're unable to send or receive invites, try reinstalling Discord.
 
