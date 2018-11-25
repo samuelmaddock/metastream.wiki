@@ -1,4 +1,10 @@
-If you're having trouble connecting to a friend in Metastream, it's important to know which method you're using to connect. There are two possible methods: Friend Codes and Direct IP.
+If you're having trouble connecting to a friend in Metastream, it's important to know which method you're using to connect. There are three possible methods: Discord, Friend Codes, and Direct IP.
+
+## [Discord](https://discordapp.com/)
+
+Discord relies on Friend Codes for establishing a connection. See the next section for more info.
+
+If you're unable to send or receive invites, try reinstalling Discord.
 
 ## Friend Codes
 
