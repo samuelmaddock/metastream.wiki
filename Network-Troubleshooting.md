@@ -11,6 +11,10 @@ Unfortunately, this can fail for various reasons such as network firewalls or [N
 
 You can try configuring your router to use an Open NAT configuration. Otherwise it may be best to try the connecting using a Direct IP if you're experiencing these problems.
 
+### For improved networking reliability...
+
+Please consider [donating on Patreon](https://www.patreon.com/metastream). Having more funding leads to more options for improving networking infrastructure. With enough support, a relay server option could be provided for users who fail to connect.
+
 ## Direct IP
 
 Using your public IP address, a friend can connect directly to your Metastream session. To get your public IP address, you can [search on Google for "my ip"](https://www.google.com/search?q=my+ip).
