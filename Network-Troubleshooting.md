@@ -11,7 +11,7 @@ If you're unable to send or receive invites, try reinstalling Discord.
 A friend code is a 64-character code which looks something like this:
 `e1072248e229339983a94684ea6de39336862f276266ccd91368655a77a7c211`
 
-By sharing this with a friend, you're connected to them using Peer-to-Peer (P2P) networking. This relies on a few different services to coordinate sending information between you and the friend you're trying to connect to.
+By sharing this with a friend, you're connected to them using Peer-to-Peer (P2P) networking. This relies on a few different services to establish communication between you and the friend you're trying to connect to.
 
 Unfortunately, this can fail for various reasons such as network firewalls or [NAT](https://en.wikipedia.org/wiki/Network_address_translation) configured in your router. If you're on a corporate network, or possibly another network you don't own yourself, it might be using an incompatible type of NAT (e.g. symmetric NAT).
 
@@ -23,13 +23,13 @@ Please consider [donating on Patreon](https://www.patreon.com/metastream). Havin
 
 ## Direct IP
 
-Using your public IP address, a friend can connect directly to your Metastream session. To get your public IP address, you can [search on Google for "my ip"](https://www.google.com/search?q=my+ip).
+Using your public IP address, a friend can connect directly to your Metastream session. To get your public IP address, you can [search on Google for "ip"](https://www.google.com/search?q=ip).
 
 This is generally the most reliable method of connecting to a friend, but it does require forwarding ports.
 
 ### Port forwarding
 
-Here's a guide for [how to set up port forwarding on a router](https://www.wikihow.com/Set-Up-Port-Forwarding-on-a-Router). The required port to forward is TCP 27064. This should be the destination port if your router specifies.
+Here's a guide for [how to set up port forwarding on a router](https://www.wikihow.com/Set-Up-Port-Forwarding-on-a-Router). The required port to forward is **TCP 27064**. This should be the destination port if your router specifies.
 
 ### Hamachi
 
