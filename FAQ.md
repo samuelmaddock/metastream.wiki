@@ -6,6 +6,10 @@ See the [Network Troubleshooting guide](./Network-Troubleshooting).
 
 Metastream works by synchronizing each user's video stream. This means everyone will need to login to an account to watch.
 
+### Can Metastream be used on Android/iOS?
+
+No. This would likely require maintaining a Chromium fork for these platforms which is too much work for the one individual currently building Metastream.
+
 ### How do I stream files saved on my computer?
 
 This isn't supported by Metastream and there are currently no plans to support it.
