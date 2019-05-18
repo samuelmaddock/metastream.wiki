@@ -7,7 +7,7 @@ Metastream servers are used to initiate peer-to-peer connections. Servers are lo
 
 Certain regions may be blocked from accessing Metastream servers. This currently includes [Russia](https://isitblockedinrussia.com/?host=signal.rtc.getmetastream.com).
 
-If you're affected by this, you'll need a VPN in order to access Metastream servers.
+If you're affected by this, you'll need a VPN in order to access Metastream servers for now.
 
 ## More help
 
