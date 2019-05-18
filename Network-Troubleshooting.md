@@ -1,39 +1,11 @@
-If you're having trouble connecting to a friend in Metastream, it's important to know which method you're using to connect. There are three possible methods: Discord, Friend Codes, and Direct IP.
+Metastream servers are used to find peers to initiate peer-to-peer connections. Servers are located at
+- signal.rtc.getmetastream.com
+- turn.rtc.getmetastream.com
 
-## [Discord](https://discordapp.com/)
 
-Discord invites for Metastream rely on Friend Codes for establishing a connection. See the next section for more info.
+## Regional IP blocking
 
-If you're unable to send or receive invites, try reinstalling Discord.
-
-## Friend Codes
-
-A friend code is a 64-character code which looks something like this:
-`e1072248e229339983a94684ea6de39336862f276266ccd91368655a77a7c211`
-
-By sharing this with a friend, you're connected to them using Peer-to-Peer (P2P) networking. This relies on a few different services to establish communication between you and the friend you're trying to connect to.
-
-Unfortunately, this can fail for various reasons such as network firewalls or [NAT](https://en.wikipedia.org/wiki/Network_address_translation) configured in your router. If you're on a corporate network, or possibly another network you don't own yourself, it might be using an incompatible type of NAT (e.g. symmetric NAT).
-
-You can try configuring your router to use an Open NAT configuration. Otherwise it may be best to try the connecting using a Direct IP if you're experiencing these problems.
-
-### For improved networking reliability...
-
-Please consider [donating on Patreon](https://www.patreon.com/metastream). Having more funding leads to more options for improving networking infrastructure. With enough support, a relay server option could be provided for users who fail to connect.
-
-## Direct IP
-
-Using your public IP address, a friend can connect directly to your Metastream session. To get your public IP address, you can [search on Google for "ip"](https://www.google.com/search?q=ip).
-
-This is generally the most reliable method of connecting to a friend, but it does require forwarding ports.
-
-### Port forwarding
-
-Here's a guide for [how to set up port forwarding on a router](https://www.wikihow.com/Set-Up-Port-Forwarding-on-a-Router). The required port to forward is **TCP 27064**. This should be the destination port if your router specifies.
-
-### Hamachi
-
-[Hamachi](http://www.vpn.net/) is an alternative tool you can use to establish Direct IP connections without forwarding ports.
+Certain regions may be blocked from accessing Metastream servers. This currently includes [Russia](https://isitblockedinrussia.com/?host=signal.rtc.getmetastream.com).
 
 ## More help
 
