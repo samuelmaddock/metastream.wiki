@@ -1,4 +1,4 @@
-Metastream servers are used to find peers to initiate peer-to-peer connections. Servers are located at
+Metastream servers are used to initiate peer-to-peer connections. Servers are located at
 - signal.rtc.getmetastream.com
 - turn.rtc.getmetastream.com
 
