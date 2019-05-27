@@ -2,7 +2,7 @@ Metastream servers are used to initiate peer-to-peer connections. Servers are lo
 - signal.rtc.getmetastream.com
 - turn.rtc.getmetastream.com
 
-# Supported browser
+## Supported browser
 
 Metastream supports the following browsers:
 - Chrome/Chromium
