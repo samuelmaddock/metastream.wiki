@@ -1,4 +1,4 @@
-Metastream servers are used to initiate peer-to-peer connections. Servers are located at
+Metastream servers are used to initiate peer-to-peer (P2P) connections. Servers are located at
 - signal.rtc.getmetastream.com
 - turn.rtc.getmetastream.com
 
@@ -19,6 +19,10 @@ Make sure you're using one of the browsers above.
 Certain regions may be blocked from accessing Metastream servers. This currently includes [Russia](https://isitblockedinrussia.com/?host=signal.rtc.getmetastream.com).
 
 If you're affected by this, you'll need a VPN in order to access Metastream servers for now.
+
+## Browser extensions
+
+Disabling browser extensions can help rule out conflicting issues. WebRTC is used to establish connections between peers which could be limited via extensions.
 
 ## More help
 
