@@ -14,15 +14,19 @@ Metastream supports the following browsers:
 
 Make sure you're using one of the browsers above.
 
+## Browser extensions
+
+Disabling browser extensions can help rule out conflicting issues. WebRTC is used to establish connections between peers which could be limited by extensions. This is common among privacy related extensions.
+
+### Firefox
+
+Check your config by entering `about:config` in the address bar. Search for `media.peerconnection.enabled` to see if it's disabled.
+
 ## Regional IP blocking
 
 Certain regions may be blocked from accessing Metastream servers. This currently includes [Russia](https://isitblockedinrussia.com/?host=signal.rtc.getmetastream.com).
 
 If you're affected by this, you'll need a VPN in order to access Metastream servers for now.
-
-## Browser extensions
-
-Disabling browser extensions can help rule out conflicting issues. WebRTC is used to establish connections between peers which could be limited via extensions.
 
 ## More help
 
