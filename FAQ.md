@@ -21,3 +21,7 @@ It could be possible to support an app like [Plex](https://www.plex.tv/) in the 
 This isn't supported by Metastream and there are currently no plans to support it.
 
 Generally screen-sharing requires a lot of bandwidth, scaling up with the number of users. Ideally there's a central media server rebroadcasting streams which can cost $$$ to manage. I would recommend using a different app such as Discord, Slack, or Google Hangouts for this functionality.
+
+### Where can I get support?
+
+Join the [Metastream Discord server](https://discord.gg/nfwPRb9).
