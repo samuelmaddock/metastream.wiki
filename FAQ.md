@@ -2,6 +2,12 @@
 
 See the [Network Troubleshooting guide](./Network-Troubleshooting).
 
+### I'm coming from Rabbit, what are some things I should know?
+
+1. A Chrome/Firefox extension is needed to watch.
+2. In order to watch together, all viewers must have their own logins (ie. Netflix, Hulu, etc).
+3. A universal browser like Rabbit is not available.
+
 ### How can others watch my Netflix/Hulu/_[Paid-streaming-service]_ stream?
 
 Metastream works by synchronizing each user's video stream. This means everyone will need to login to an account to watch.
@@ -20,7 +26,7 @@ It could be possible to support an app like [Plex](https://www.plex.tv/) in the 
 
 This isn't supported by Metastream and there are currently no plans to support it.
 
-Generally screen-sharing requires a lot of bandwidth, scaling up with the number of users. Ideally there's a central media server rebroadcasting streams which can cost $$$ to manage. I would recommend using a different app such as Discord, Slack, or Google Hangouts for this functionality.
+Screen-sharing requires a lot of bandwidth, and money, scaling up with the number of users. If you need this functionality, you can try Discord screen sharing.
 
 ### Where can I get support?
 
