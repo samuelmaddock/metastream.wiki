@@ -8,6 +8,8 @@ See the [Network Troubleshooting guide](./Network-Troubleshooting).
 2. In order to watch together, all viewers must have their own logins (ie. Netflix, Hulu, etc).
 3. A universal browser like Rabbit is not available.
 
+If you run into a "Refused to connect" error with Netflix, you may want to try using Firefox. The problem is known and documented in [issue #135](https://github.com/samuelmaddock/metastream/issues/135).
+
 ### How can others watch my Netflix/Hulu/_[Paid-streaming-service]_ stream?
 
 Metastream works by synchronizing each user's video stream. This means everyone will need to login to an account to watch.
