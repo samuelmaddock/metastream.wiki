@@ -14,7 +14,7 @@ If you run into a "Refused to connect" error with Netflix, you may want to try u
 
 Metastream works by synchronizing each user's video stream. This means everyone will need to login to an account to watch.
 
-### Will Metastream become available on Android/iOS?
+### Will Metastream become available on mobile (Android/iOS)?
 
 Metastream is currently unsupported on these platforms. Mobile Firefox may be an officially supported platform in the future.
 
