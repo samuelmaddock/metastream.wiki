@@ -30,4 +30,6 @@ If you're affected by this, you'll need a VPN in order to access Metastream serv
 
 ## More help
 
+For more general questions, [see the FAQ](https://github.com/samuelmaddock/metastream/wiki/FAQ).
+
 If none of the above works for you, we might also be able to help out in the #support channel of the [Metastream Discord community](https://discord.gg/nfwPRb9).
