@@ -18,7 +18,7 @@ See the [Network Troubleshooting guide](./Network-Troubleshooting).
 ### I'm coming from Rabbit, what are some things I should know?
 
 1. A Chrome/Firefox extension is needed to watch.
-2. In order to watch together, all viewers must have their own logins (ie. Netflix, Hulu, etc).
+2. In order to watch together, all viewers must have their own account (ie. Netflix, Hulu, etc).
 3. A universal browser like Rabbit is not available.
 
 If you run into a "Refused to connect" error with Netflix, you may want to try using Firefox. The problem is known and documented in [issue #135](https://github.com/samuelmaddock/metastream/issues/135).
