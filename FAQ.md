@@ -1,3 +1,16 @@
+### How do I use Metastream?
+
+[See this video on Twitter](https://twitter.com/GetMetastream/status/1130322517166575617) for a quick visual tutorial.
+
+In summary:
+1. Send your session URL to friends to invite them.
+   1. Private sessions (default) require accepting users who join.
+1. Open the media browser to find the media you want to share in the session.
+1. Press the "Add to Session" button.
+1. Enjoy watching with friends!
+
+If the video doesn't autoplay, you might need to interact with the webpage to start playback. Double-clicking the screen allows you to interact with the webpage locally.
+
 ### Why can't I connect to my friend?
 
 See the [Network Troubleshooting guide](./Network-Troubleshooting).
@@ -17,6 +30,10 @@ Metastream works by synchronizing each user's video stream. This means everyone 
 ### Will Metastream become available on mobile (Android/iOS)?
 
 Metastream is currently unsupported on these platforms. Mobile Firefox may be an officially supported platform in the future.
+
+### How can I hide the UI on top of the video?
+
+Leave your mouse cursor idle for a few seconds and it will hide while the video is playing. The chat can be [docked to the right](https://twitter.com/GetMetastream/status/1147289795087032320) if preferred.
 
 ### How do I stream files saved on my device?
 
