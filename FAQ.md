@@ -31,6 +31,10 @@ Metastream works by synchronizing each user's video stream. This means everyone 
 
 Metastream is currently unsupported on these platforms. Mobile Firefox may be an officially supported platform in the future.
 
+### Is Metastream safe to use?
+
+Metastream uses your own browser to watch videos on the web. You should check that your browser is using the latest version. For added security, consider using an adblocker—although I'd recommend disabling it for creators you'd like to support.
+
 ### How can I hide the UI on top of the video?
 
 Leave your mouse cursor idle for a few seconds and it will hide while the video is playing. The chat can be [docked to the right](https://twitter.com/GetMetastream/status/1147289795087032320) if preferred.
