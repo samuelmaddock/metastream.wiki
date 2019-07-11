@@ -12,7 +12,7 @@ Metastream supports the following browsers:
 - Vivaldi
 - Any Chrome-based browser with extension support
 
-Make sure you're using one of the browsers above and that they're up-to-date.
+Make sure you're using one of the browsers above and that they're **using the latest version**.
 
 ## Browser extensions
 
