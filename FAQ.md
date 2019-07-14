@@ -9,7 +9,8 @@ In summary:
 1. Press the "Add to Session" button.
 1. Enjoy watching with friends!
 
-If the video doesn't autoplay, you might need to interact with the webpage to start playback. Double-clicking the screen allows you to interact with the webpage locally.
+#### Videos without autoplay
+If the video doesn't autoplay, everyone in the session will need to interact with the page to start playback. Double-clicking the screen allows you to interact with the webpage locally in case pressing a play button is necessary.
 
 ### Why can't I connect to my friend?
 
