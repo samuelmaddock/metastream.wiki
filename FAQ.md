@@ -44,7 +44,7 @@ Leave your mouse cursor idle for a few seconds and it will hide while the video 
 
 This isn't supported by Metastream and there are currently no plans to support it.
 
-It could be possible to support an app like [Plex](https://www.plex.tv/) in the future. Everyone would need access to the same Plex media server.
+[Plex](https://www.plex.tv/) is partially supported. [See issue for usage.](https://github.com/samuelmaddock/metastream/issues/129)
 
 ### How do I share my screen with others in the session?
 
