@@ -24,7 +24,7 @@ Check your config by entering `about:config` in the address bar. Search for `med
 
 ## Regional IP blocking
 
-Certain regions may be blocked from accessing Metastream servers. This currently includes [Russia](https://isitblockedinrussia.com/?host=signal.rtc.getmetastream.com).
+Certain regions may be blocked from accessing Metastream servers. This currently includes [Russia](https://isitblockedinrussia.com/?host=signal.rtc.getmetastream.com) due to government censorship.
 
 If you're affected by this, you'll need a VPN in order to access Metastream servers for now.
 
