@@ -1,6 +1,6 @@
-Metastream servers are used to initiate peer-to-peer (P2P) connections. Servers are located at
-- signal.rtc.getmetastream.com
-- turn.rtc.getmetastream.com
+Try following some of the suggestions below to help resolve a network error.
+
+If you're unable to resolve the issue, the best way to support the developer in fixing this would be to check the developer tools console ([Chrome](https://developers.google.com/web/tools/chrome-devtools/console/javascript#setup), [Firefox](https://developer.mozilla.org/en-US/docs/Tools/Web_Console/Opening_the_Web_Console)) for errors and send them in either a [GitHub issue](https://github.com/samuelmaddock/metastream/issues) or through [Discord](https://discord.gg/nfwPRb9).
 
 ## Supported browser
 
@@ -27,6 +27,14 @@ Check your config by entering `about:config` in the address bar. Search for `med
 Certain regions may be blocked from accessing Metastream servers. This currently includes [Russia](https://isitblockedinrussia.com/?host=signal.rtc.getmetastream.com) due to government censorship.
 
 If you're affected by this, you'll need a VPN in order to access Metastream servers for now.
+
+## Servers
+
+Metastream servers are used to initiate peer-to-peer (P2P) connections. Servers are located at
+- signal.rtc.getmetastream.com
+- turn.rtc.getmetastream.com
+
+Ensure that these are reachable from your machine. If you receive a HTTP 403 Forbidden error, that's okay.
 
 ## More help
 
