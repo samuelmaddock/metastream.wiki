@@ -36,6 +36,10 @@ Metastream is currently unsupported on these platforms. Mobile Firefox may be an
 
 Metastream uses your own browser to watch videos on the web. You should check that your browser is using the latest version. For added security, consider using an adblocker—although I'd recommend disabling it for creators you'd like to support.
 
+### How do I end the session?
+
+When the host leaves the session will be ended and everyone will be disconnected. To clear all media queued in the session, press the next/skip button until the queue is empty.
+
 ### How can I hide the UI on top of the video?
 
 Leave your mouse cursor idle for a few seconds and it will hide while the video is playing. The chat can be [docked to the right](https://twitter.com/GetMetastream/status/1147289795087032320) if preferred.
