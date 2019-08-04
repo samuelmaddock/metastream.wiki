@@ -22,6 +22,10 @@ Disabling browser extensions can help rule out conflicting issues. WebRTC is use
 
 Check your config by entering `about:config` in the address bar. Search for `media.peerconnection.enabled` to see if it's disabled.
 
+## VPN
+
+If you're using a VPN, try disabling it to see if it fixes the problem.
+
 ## Regional IP blocking
 
 Certain regions may be blocked from accessing Metastream servers. This currently includes [Russia](https://isitblockedinrussia.com/?host=signal.rtc.getmetastream.com) due to government censorship.
