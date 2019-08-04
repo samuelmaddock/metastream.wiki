@@ -1,3 +1,11 @@
+### Metastream isn't working
+
+1. Make sure your browser is up to date.
+1. Ensure that the extension has access ["on all sites"](https://user-images.githubusercontent.com/1656324/62320161-8c500480-b46d-11e9-8301-33f57dd30447.png).
+1. Try disabling all other extensions in case one is conflicting.
+1. Toggle any anti-virus/network protection software (McAfee).
+1. Read the rest of the guide for more specific troubleshooting.
+
 ### How do I use Metastream?
 
 [See this video on Twitter](https://twitter.com/GetMetastream/status/1130322517166575617) for a quick visual tutorial.
