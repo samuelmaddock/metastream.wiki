@@ -3,6 +3,7 @@
 1. Make sure your browser is up to date.
 1. Ensure that the extension has access ["on all sites"](https://user-images.githubusercontent.com/1656324/62320161-8c500480-b46d-11e9-8301-33f57dd30447.png).
 1. Try disabling all other extensions in case one is conflicting.
+   1. Privacy Badger is known to cause issues.
 1. Allow third-party cookies–needed as Metastream embeds other websites.
 1. Toggle any anti-virus/network protection software (McAfee).
 1. Read the rest of the guide for more specific troubleshooting.
