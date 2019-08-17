@@ -36,7 +36,7 @@ If you run into a "Refused to connect" error with Netflix, you may want to try u
 
 ### How can others watch my Netflix/Hulu/_[Paid-streaming-service]_ stream?
 
-Metastream works by synchronizing each user's video stream. This means everyone will need to login to an account to watch.
+Metastream works by synchronizing each user's video stream. This means everyone will need to login to an account to watch. Purchased movie streams require everyone to own the movie.
 
 ### Will Metastream become available on mobile (Android/iOS)?
 
