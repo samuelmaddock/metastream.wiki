@@ -24,7 +24,7 @@ Check your config by entering `about:config` in the address bar. Search for `med
 
 ## VPN
 
-If you're using a VPN, try disabling it to see if it fixes the problem.
+If you're using a VPN, try disabling it to see if it fixes the problem. Some VPNs prevent your IP address from being used by WebRTC which causes issues for Metastream.
 
 ## Regional IP blocking
 
