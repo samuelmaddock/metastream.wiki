@@ -10,6 +10,7 @@ Metastream supports the following browsers:
 - Edge (new Chromium version)
 - Opera
 - Vivaldi
+- Brave
 - Any Chrome-based browser with extension support
 
 Make sure you're using one of the browsers above and that they're **using the latest version**.
