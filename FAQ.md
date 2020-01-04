@@ -8,7 +8,6 @@
 1. Try disabling all other extensions in case one is conflicting.
    1. Privacy Badger is known to cause issues.
 1. Toggle any anti-virus/network protection software (McAfee).
-1. Try pressing the 'Open in popup' button under the `⋮` playback button.
 1. Read the rest of the guide for more specific troubleshooting.
 
 ### How do I use Metastream?
