@@ -40,6 +40,10 @@ If you run into a "Refused to connect" error with Netflix, you may want to try u
 
 Metastream works by synchronizing each user's video stream. This means everyone will need to login to an account to watch. Purchased movie streams require everyone to own the movie.
 
+### Why can't I login to Netflix/Hulu/etc?
+
+If when you login you're returned back to the login page, this is likely caused by a browser policy disabling third-party cookies. Try the solution under [Metastream isn't working](#metastream-isnt-working).
+
 ### Will Metastream become available on mobile (Android/iOS)?
 
 Metastream is currently unsupported on these platforms. Mobile Firefox may be an officially supported platform in the future.
