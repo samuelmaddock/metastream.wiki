@@ -6,7 +6,7 @@
    1. (Chrome) Go to chrome://flags and disable `#same-site-by-default-cookies`. Restart the browser for the changes to take effect.
    1. (Brave) Open shield settings and set 'All cookies allowed'.
 1. Try disabling all other extensions in case one is conflicting.
-   1. Privacy Badger is known to cause issues.
+   1. Privacy Badger and Dark Reader are known to cause issues.
 1. Toggle any anti-virus/network protection software (McAfee).
 1. Read the rest of the guide for more specific troubleshooting.
 
