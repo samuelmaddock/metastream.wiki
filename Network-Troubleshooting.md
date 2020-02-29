@@ -27,6 +27,10 @@ Check your config by entering `about:config` in the address bar. Search for `med
 
 If you're using a VPN, try disabling it to see if it fixes the problem. Some VPNs prevent your IP address from being used by WebRTC which causes issues for Metastream.
 
+## DNS
+
+You can try changing your DNS settings to use a Public DNS server. Check out [Google's Public DNS guide](https://developers.google.com/speed/public-dns/docs/using) for using their DNS.
+
 ## Regional IP blocking
 
 Certain regions may be blocked from accessing Metastream servers. This currently includes [Russia](https://isitblockedinrussia.com/?host=signal.rtc.getmetastream.com) due to government censorship.
