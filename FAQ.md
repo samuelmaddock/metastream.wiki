@@ -5,6 +5,7 @@
 1. Allow third-party cookies–needed as Metastream embeds other websites.
    1. (Chrome) Go to chrome://flags and disable `#same-site-by-default-cookies`. Restart the browser for the changes to take effect.
    1. (Brave) Open shield settings and set 'All cookies allowed'.
+   1. Alternatively, press the 'Open in popup' button under the `⋮` menu in the playback controls.
 1. Try disabling all other extensions in case one is conflicting.
    1. Privacy Badger, Dark Reader, and Disable HTML5 Autoplay are known to cause issues.
 1. Toggle any anti-virus/network protection software (McAfee).
