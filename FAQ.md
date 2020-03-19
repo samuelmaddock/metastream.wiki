@@ -61,6 +61,8 @@ Metastream is currently unsupported on these platforms. Mobile Firefox may be an
 
 Metastream uses your own browser to watch videos on the web. You should check that your browser is using the latest version. For added security, consider using an adblocker—although I'd recommend disabling it for creators you'd like to support.
 
+For concerns about the Metastream Remote browser extension, a [privacy policy](https://getmetastream.com/privacy-policy.html) is available and the [source code](https://github.com/samuelmaddock/metastream/tree/master/packages/metastream-remote-extension) is free to be audited.
+
 ### How do I end the session?
 
 When the host leaves the session will be ended and everyone will be disconnected. To clear all media queued in the session, press the next/skip button until the queue is empty.
