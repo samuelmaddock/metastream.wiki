@@ -6,8 +6,7 @@
    1. (Chrome) Go to chrome://flags and disable `#same-site-by-default-cookies`. Restart the browser for the changes to take effect.
    1. (Brave) Open shield settings and set 'All cookies allowed'.
    1. Alternatively, press the 'Open in popup' button under the `⋮` menu in the playback controls.
-1. Try disabling all other extensions in case one is conflicting.
-   1. Privacy Badger, Dark Reader, and Disable HTML5 Autoplay are known to cause issues.
+1. Try disabling all other extensions in case one is conflicting. Check the [incompatible extensions list](#incompatible-extensions) for known conflicts.
 1. Toggle any anti-virus/network protection software (McAfee).
 1. Read the rest of the guide for more specific troubleshooting.
 
@@ -18,6 +17,15 @@
 | Netflix | Playback stops when pressing play in popup window | Use playback controls in the Metastream app window. |
 | Hulu | Can't login | Use Firefox.<br>OR<br>Allow third-party cookies, [see above.](#metastream-isnt-working)<br>OR<br>1. Copy video link from another tab.<br>2. Open in popup player.<br>3. Use Metastream playback controls to play/pause/seek. |
 | Crunchyroll | Can't login | See Hulu's solution. |
+
+#### Incompatible extensions
+
+| Extension | Problem | Solution |
+| --- | --- | --- |
+| Adblock | "An error occurred" on YouTube | Disable and prefer using [uBlock Origin](https://github.com/gorhill/uBlock#installation). |
+| Dark Reader | Chat scrollbar blocks content | Disable usage on Metastream in extension popup. |
+| Privacy Badger | Prevents some sites from playing. | Disable for Metastream. |
+| Disable HTML5 Autoplay | Prevents media from playing when joining a session. | Disable/remove extension. |
 
 ### How do I use Metastream?
 
