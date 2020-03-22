@@ -63,7 +63,7 @@ If when you login you're returned back to the login page, this is likely caused 
 
 ### Will Metastream become available on mobile (Android/iOS)?
 
-Metastream is currently unsupported on these platforms. Mobile Firefox may be an officially supported platform in the future.
+Metastream is currently unsupported on these platforms. Mobile Firefox on Android is partially supported, but isn't as good of an experience as on desktops.
 
 ### Is Metastream safe to use?
 
