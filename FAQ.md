@@ -33,7 +33,7 @@
 
 In summary:
 1. Send your session URL to friends to invite them.
-   1. Private sessions (default) require accepting users who join.
+   1. Private sessions (default) require allowing users to join.
 1. Open the media browser to find the media you want to share in the session.
 1. Press the "Add to Session" button.
 1. Enjoy watching with friends!
