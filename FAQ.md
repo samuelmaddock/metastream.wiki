@@ -45,7 +45,7 @@ If the video doesn't autoplay, everyone in the session will need to interact wit
 
 See the [Network Troubleshooting guide](./Network-Troubleshooting).
 
-### I'm coming from Rabbit, what are some things I should know?
+### I've used Rabbit before, what are some things I should know?
 
 1. A Chrome/Firefox extension is needed to watch.
 2. In order to watch together, **everyone must have their own account with a subscription** (ie. Netflix, Hulu, etc).
