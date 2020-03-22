@@ -22,7 +22,7 @@
 
 | Extension | Problem | Solution |
 | --- | --- | --- |
-| Adblock | "An error occurred" on YouTube | Disable and prefer using [uBlock Origin](https://github.com/gorhill/uBlock#installation). |
+| Adblock | "An error occurred" on YouTube | Disable and prefer using [uBlock Origin](https://github.com/gorhill/uBlock#ublock-origin). |
 | Dark Reader | Chat scrollbar blocks content | Disable usage on Metastream in extension popup. |
 | Privacy Badger | Prevents some sites from playing. | Disable for Metastream. |
 | Disable HTML5 Autoplay | Prevents media from playing when joining a session. | Disable/remove extension. |
