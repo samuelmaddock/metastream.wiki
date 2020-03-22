@@ -1,6 +1,7 @@
 ### Metastream isn't working
 
-1. Make sure your browser is up to date.
+1. Verify that your browser is up to date.
+1. Verify that Metastream is up to date. The version on the menu should match [the latest release.](https://github.com/samuelmaddock/metastream/releases)
 1. (Chrome) Ensure that the extension has access ["on all sites"](https://user-images.githubusercontent.com/1656324/62320161-8c500480-b46d-11e9-8301-33f57dd30447.png).
 1. Allow third-party cookies–needed as Metastream embeds other websites.
    1. (Chrome) Go to chrome://flags and disable `#same-site-by-default-cookies`. Restart the browser for the changes to take effect.
