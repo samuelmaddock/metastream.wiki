@@ -18,6 +18,7 @@
 | Netflix | Playback stops when pressing play in popup window | Use playback controls in the Metastream app window. |
 | Hulu | Can't login | Use Firefox.<br>OR<br>Allow third-party cookies, [see above.](#metastream-isnt-working)<br>OR<br>1. Copy video link from another tab.<br>2. Open in popup player.<br>3. Use Metastream playback controls to play/pause/seek. |
 | Crunchyroll | Can't login | See Hulu's solution. |
+| Amazon Video | Can't login | See Hulu's solution. |
 
 #### Incompatible extensions
 
