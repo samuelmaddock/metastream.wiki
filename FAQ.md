@@ -63,6 +63,14 @@ Metastream works by synchronizing each user's video stream. This means everyone 
 
 If when you login you're returned back to the login page, this is likely caused by a browser policy disabling third-party cookies. Try the solution under [Metastream isn't working](#metastream-isnt-working).
 
+### What's the limit for how many folks can join my session?
+
+Currently, the default option in Metastream is that an unlimited number of users can connect to a session. However, this is largely untested and could be potentially unstable. In practice, there have been sessions with over 50 users which operated smoothly.
+
+Metastream is designed such that the host of the session manages the networking between all connected users. This means the limiting factor is the host's network. If you'd like to create a session for a large number of users (50+), it's recommended to use a wired, stable network connection.
+
+It's worth noting that Metastream doesn't transmit any video or audio data so bandwidth costs shouldn't be expected to run very high, but again, this is largely untested.
+
 ### Will Metastream become available on mobile (Android/iOS)?
 
 Metastream is currently unsupported on these platforms. Mobile Firefox on Android is partially supported, but isn't as good of an experience as on desktops.
