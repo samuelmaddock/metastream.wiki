@@ -73,7 +73,7 @@ It's worth noting that Metastream doesn't transmit any video or audio data so ba
 
 ### Will Metastream become available on mobile (Android/iOS)?
 
-Metastream is currently unsupported on these platforms. Mobile Firefox on Android is partially supported, but isn't as good of an experience as on desktops.
+Metastream is unsupported on these platforms. The amount of effort to build and maintain apps for them is too great for the resources afforded to this project. Mobile Firefox on Android is partially supported, but isn't a development focus so the experience is lesser to that on desktops.
 
 ### Is Metastream safe to use?
 
