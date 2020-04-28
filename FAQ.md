@@ -81,6 +81,8 @@ Metastream uses your own browser to watch videos on the web. You should check th
 
 For concerns about the Metastream Remote browser extension, a [privacy policy](https://getmetastream.com/privacy-policy.html) is available and the [source code](https://github.com/samuelmaddock/metastream/tree/master/packages/metastream-remote-extension) is free to be audited.
 
+Additionally, [the Firefox browser addon](https://addons.mozilla.org/en-US/firefox/addon/metastream-remote/) is part of Mozilla's Recommended extensions program which receives more thorough code reviews.
+
 ### How do I end the session?
 
 When the host leaves the session will be ended and everyone will be disconnected. To clear all media queued in the session, press the next/skip button until the queue is empty.
