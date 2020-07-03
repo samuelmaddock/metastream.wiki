@@ -19,6 +19,8 @@ Make sure you're using one of the browsers above and that they're **using the la
 
 Disabling browser extensions can help rule out conflicting issues. WebRTC is used to establish connections between peers which could be limited by extensions. This is common among privacy related extensions.
 
+[See list of Extension issues in the FAQ.](https://github.com/samuelmaddock/metastream/wiki/FAQ#extension-issues)
+
 ### Firefox
 
 Check your config by entering `about:config` in the address bar. Search for `media.peerconnection.enabled` to see if it's disabled.
