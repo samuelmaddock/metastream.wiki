@@ -20,7 +20,7 @@
 | Crunchyroll | Can't login | See Hulu's solution. |
 | Amazon Video | Can't login | See Hulu's solution. |
 
-#### Incompatible extensions
+#### Extension issues
 
 | Extension | Problem | Solution |
 | --- | --- | --- |
