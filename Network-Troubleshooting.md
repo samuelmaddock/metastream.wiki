@@ -15,6 +15,8 @@ Metastream supports the following browsers:
 
 Make sure you're using one of the browsers above and that they're **using the latest version**.
 
+**Apple iOS devices (iPhone, iPad) are not supported.**
+
 ## Browser extensions
 
 Disabling browser extensions can help rule out conflicting issues. WebRTC is used to establish connections between peers which could be limited by extensions. This is common among privacy related extensions.
