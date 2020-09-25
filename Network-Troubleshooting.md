@@ -1,7 +1,5 @@
 Try following some of the suggestions below to help resolve a network error.
 
-If you're unable to resolve the issue, the best way to support the developer in fixing this would be to check the developer tools console ([Chrome](https://developers.google.com/web/tools/chrome-devtools/console/javascript#setup), [Firefox](https://developer.mozilla.org/en-US/docs/Tools/Web_Console/Opening_the_Web_Console)) for errors and send them in either a [GitHub issue](https://github.com/samuelmaddock/metastream/issues) or through [Discord](https://discord.gg/nfwPRb9).
-
 ## Supported browser
 
 Metastream supports the following browsers:
