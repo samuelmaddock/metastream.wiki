@@ -62,9 +62,11 @@ Metastream is designed such that the host of the session manages the networking 
 
 It's worth noting that Metastream doesn't transmit any video or audio data so bandwidth costs shouldn't be expected to run very high, but again, this is largely untested.
 
-### Will Metastream become available on mobile (Android/iOS)?
+### Is Metastream available on mobile (Android/iPhone)?
 
-Metastream is unsupported on these platforms. The amount of effort to build and maintain apps for them is too great for the resources afforded to this project. Mobile Firefox on Android is partially supported, but isn't a development focus so the experience is lesser to that on desktops.
+Yes! Metastream works across any modern web browser. However, certain websites like Netflix are unavailable without the Metastream Remote browser extension.
+
+If you're using Android, you may consider trying Mobile Firefox which supports browser extensions.
 
 ### Is Metastream safe to use?
 
