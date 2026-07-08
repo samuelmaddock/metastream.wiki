@@ -1,7 +1,7 @@
 ### Metastream isn't working
 
 1. Verify that your browser is up to date.
-1. Verify that Metastream is up to date. The version on the menu should match [the latest release.](https://github.com/samuelmaddock/metastream/releases)
+1. Verify that Metastream is up to date and that no "Update" button appears at the top of the screen.
 1. (Chrome) Ensure that the extension has access ["on all sites"](https://user-images.githubusercontent.com/1656324/62320161-8c500480-b46d-11e9-8301-33f57dd30447.png).
 1. Allow third-party cookies–needed as Metastream embeds other websites.
    1. (Chrome) Go to chrome://flags and disable `#same-site-by-default-cookies`. Restart the browser for the changes to take effect.
@@ -32,6 +32,7 @@ In summary:
 1. Enjoy watching with friends!
 
 #### Videos without autoplay
+
 If the video doesn't autoplay, everyone in the session will need to interact with the page to start playback. Double-clicking the screen allows you to interact with the webpage locally in case pressing a play button is necessary.
 
 ### Why can't I connect to my friend?
@@ -80,21 +81,13 @@ Additionally, [the Firefox browser addon](https://addons.mozilla.org/en-US/firef
 
 When the host leaves the session will be ended and everyone will be disconnected. To clear all media queued in the session, press the next/skip button until the queue is empty.
 
-### How can I hide the UI on top of the video?
-
-Leave your mouse cursor idle for a few seconds and it will hide while the video is playing. The chat can be [docked to the right](https://twitter.com/GetMetastream/status/1147289795087032320) if preferred.
-
 ### How do I stream files saved on my device?
 
-This isn't supported by Metastream and there are currently no plans to support it.
-
-[Plex](https://www.plex.tv/) is partially supported. [See issue for usage.](https://github.com/samuelmaddock/metastream/issues/129)
+This is not yet supported, check back soon!
 
 ### How do I share my screen with others in the session?
 
-This isn't supported by Metastream and there are currently no plans to support it.
-
-Screen-sharing requires a lot of bandwidth, and money, scaling up with the number of users. If you need this functionality, you can try Discord screen sharing.
+This is not yet supported, check back soon!
 
 ### Where can I get support?
 
