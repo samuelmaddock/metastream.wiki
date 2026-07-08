@@ -73,7 +73,7 @@ If you're using Android, you may consider trying Mobile Firefox which supports b
 
 Metastream uses your own browser to watch videos on the web. You should check that your browser is using the latest version. For added security, consider using an adblocker—although I'd recommend disabling it for creators you'd like to support.
 
-For concerns about the Metastream Remote browser extension, a [privacy policy](https://getmetastream.com/privacy-policy.html) is available and the [source code](https://github.com/samuelmaddock/metastream/tree/master/packages/metastream-remote-extension) is free to be audited.
+For concerns about the Metastream Remote browser extension, a [privacy policy](https://getmetastream.com/privacy-policy.html) is available. To audit its source code, use a CRX downloader tool -- it's fairly readable and contains no obfuscation.
 
 Additionally, [the Firefox browser addon](https://addons.mozilla.org/en-US/firefox/addon/metastream-remote/) is part of Mozilla's Recommended extensions program which receives more thorough code reviews.
 
