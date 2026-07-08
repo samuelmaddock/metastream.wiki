@@ -4,16 +4,14 @@ Try following some of the suggestions below to help resolve a network error.
 
 Metastream supports the following browsers:
 - Chrome/Chromium
+- Safari
 - Firefox
-- Edge (new Chromium version)
+- Edge
 - Opera
 - Vivaldi
 - Brave
-- Any Chrome-based browser with extension support
 
 Make sure you're using one of the browsers above and that they're **using the latest version**.
-
-**Apple iOS devices (iPhone, iPad) are not supported.**
 
 ## Browser extensions
 
