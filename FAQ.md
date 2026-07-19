@@ -67,8 +67,6 @@ It's worth noting that Metastream doesn't transmit any video or audio data so ba
 
 Yes! Metastream works across any modern web browser. However, certain websites like Netflix are unavailable without the Metastream Remote browser extension.
 
-If you're using Android, you may consider trying Mobile Firefox which supports browser extensions.
-
 ### Is Metastream safe to use?
 
 Metastream uses your own browser to watch videos on the web. You should check that your browser is using the latest version. For added security, consider using an adblocker—although I'd recommend disabling it for creators you'd like to support.
